@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<link rel="stylesheet" href="">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&amp;display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="./css/core.min.css">
+		<link rel="stylesheet" href="./css/main.min.css">
+		<title></title>
+	</head>
+	<body class="page-design-noel">
+		<header class="header bg-white">
+			<div class="block-header relative overflow-hidden py-1">
+				<div class="container"> 
+					<div class="header-child lg:grid lg:grid-cols-12 -lg:flex-between gap-base relative z-2">
+						<div class="header-logo-search col-span-8 -xl:col-span-6 flex-y-center -xl:gap-x-5">
+							<div class="logo-bg flex gap-x-1 items-end w-[calc(321/920*100%)]"><a class="block-logo" href="#!"><img class="lozad logo-deffault" data-src="./img/logo.svg" alt=""/></a>
+								<div class="block-bg-icon"> </div>
+							</div>
+							<div class="header-form-search grow relative -lg:hidden">
+								<input class="rem:h-[48px] w-full p-1 pl-6 pr-12 rounded-2 border-none outline-none bg-utility-50 placeholder:text-base placeholder:text-utility-500 text-black" type="text" placeholder="Tìm kiếm...">
+								<button class="h-[100%-8px] aspect-1 rounded-2 bg-primary-2 absolute right-[4px] top-[4px] bottom-[4px]"><i class="fa-regular fa-magnifying-glass text-base text-utfility-50"></i></button>
+							</div>
+						</div>
+						<div class="block-hamburger-action col-span-4 -xl:col-span-6 justify-end flex items-center -lg:gap-x-[20px]">
+							<div class="header-user-action flex-y-center rem:gap-x-[22px]">
+								<div class="header-language"> 
+									<ul> 
+										<li class="wpml-ls-item wpml-ls-current-language"><a href="#!"> <img class="lozad undefined" data-src="./img/language/vi.svg" alt=""/><span class="wpml-ls-native">VN</span></a></li>
+										<li class="wpml-ls-item"><a href="#!"> <img class="lozad undefined" data-src="./img/language/en.svg" alt=""/><span class="wpml-ls-native">EN</span></a></li>
+									</ul>
+								</div>
+								<div class="action-phone flex-y-center gap-x-4 -lg:hidden">
+									<div class="icon flex-center shrink-0 w-12 h-12 rounded-full border border-primary-4"><i class="fa-light fa-phone-volume text-2xl text-primary-4"></i></div>
+									<div class="content"><span class="title text-sm text-utility-500">Bạn cần tư vấn?</span><a class="tell block text-2xl leading-[1.35] text-primary-4 font-bold" href="#!">1900 80 26 </a></div>
+								</div>
+							</div>
+							<div class="header-hamburger"><span></span><span></span><span></span>
+								<div id="pulseMe">
+									<div class="bar left"></div>
+									<div class="bar top"></div>
+									<div class="bar right"></div>
+									<div class="bar bottom"></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<nav class="nav-menu -lg:hidden">
+				<div class="container"> 
+					<div class="header-menu flex-between gap-3">
+						<ul class="menu-list">
+							<li class="menu-item-has-children"><a href="#!">Giới thiệu</a></li>
+							<li class="menu-item-has-children"><a href="#!">Sản phẩm</a></li>
+							<li class="menu-item-has-children"><a href="#!">Dịch vụ</a></li>
+							<li class="menu-item-has-children"><a href="#!">TIN TỨC &amp; SỰ KIỆN</a></li>
+							<li class="menu-item-has-children"><a href="#!">MEDIA &amp; COMMUNICATION</a></li>
+							<li class="menu-item-has-children"><a href="#!">LIÊN HỆ</a></li>
+							<li class="menu-item-has-children"><a href="#!">NỘI BỘ</a></li>
+						</ul>
+						<div class="block-cart"> 
+							<div class="btn-cart relative w-10 h-10 rounded-full bg-primary-4 flex-center cursor-pointer"><i class="fa-solid fa-cart-shopping text-xl text-white"> </i>
+								<div class="count-cart absolute -right-2 -top-2 w-5 h-5 rounded-full flex-center bg-primary-2 text-white rem:text-[14px] font-medium">0</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</nav>
+		</header>
+		<main>
+			<section class="section-banner">
+				<div class="swiper swiper-banner-main">
+					<div class="icon-scroll-banner absolute bottom-[70px] left-1/2 -translate-x-1/2 z-3 md:hidden"><img class="lozad max-w-[60px] " data-src="./img/icon-scroll-banner.svg" alt=""/>
+					</div>
+					<div class="swiper-wrapper"> 
+						<div class="swiper-slide relative before:content-[''] before:block before:absolute before:left-0 md:before:top-0 -md:before:bottom-0 md:before:h-full md:before:w-6/12 -md:before:w-full -md:before:h-2/6 md:before:bg-[linear-gradient(to_left,rgba(0,104,57,0),rgba(1,28,15,0.7))] -md:before:bg-[linear-gradient(to_bottom,rgba(0,104,57,0),rgba(1,28,15,0.7))] before:z-1"><a class="img-ratio md:ratio:pt-[800_1920] -md:p-0 -md:h-[calc(100vh-var(--header-height)-56px)]" href="#!"><img class="lozad undefined" data-src="./img/banner/banner-1.svg" alt=""/></a>
+							<div class="container absolute md:top-1/2 left-1/2 -md:bottom-[153px] -translate-x-1/2 md:-translate-y-1/2 z-2">
+								<div class="block-content w-5/12 -lg:w-full ">
+									<h2 class="content lg:title-48 text-[24px] font-extrabold text-white leading-[1.2]">Chất lượng vượt trội, lợi nhuận bền vững, bảo vệ tương lai xanh!</h2><a class="btn primary style-btn-tet hover mt-10 -md:mt-[20px]" href="">
+										<div class="block-content"><span>khám phá thêm</span><i class="fa-regular fa-arrow-up-right"></i>
+										</div></a>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide relative before:content-[''] before:block before:absolute before:left-0 md:before:top-0 -md:before:bottom-0 md:before:h-full md:before:w-6/12 -md:before:w-full -md:before:h-2/6 md:before:bg-[linear-gradient(to_left,rgba(0,104,57,0),rgba(1,28,15,0.7))] -md:before:bg-[linear-gradient(to_bottom,rgba(0,104,57,0),rgba(1,28,15,0.7))] before:z-1"><a class="img-ratio md:ratio:pt-[800_1920] -md:p-0 -md:h-[calc(100vh-var(--header-height)-56px)]" href="#!"><img class="lozad undefined" data-src="./img/banner/banner-2.svg" alt=""/></a>
+							<div class="container absolute md:top-1/2 left-1/2 -md:bottom-[153px] -translate-x-1/2 md:-translate-y-1/2 z-2">
+								<div class="block-content w-5/12 -lg:w-full ">
+									<h2 class="content lg:title-48 text-[24px] font-extrabold text-white leading-[1.2]">Chất lượng vượt trội, lợi nhuận bền vững, bảo vệ tương lai xanh!</h2><a class="btn primary style-btn-tet mt-10 -md:mt-[20px]" href="">
+										<div class="block-content"><span>khám phá thêm</span><i class="fa-regular fa-arrow-up-right"></i>
+										</div></a>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide relative before:content-[''] before:block before:absolute before:left-0 md:before:top-0 -md:before:bottom-0 md:before:h-full md:before:w-6/12 -md:before:w-full -md:before:h-2/6 md:before:bg-[linear-gradient(to_left,rgba(0,104,57,0),rgba(1,28,15,0.7))] -md:before:bg-[linear-gradient(to_bottom,rgba(0,104,57,0),rgba(1,28,15,0.7))] before:z-1"><a class="img-ratio md:ratio:pt-[800_1920] -md:p-0 -md:h-[calc(100vh-var(--header-height)-56px)]" href="#!"><img class="lozad undefined" data-src="./img/banner/banner-3.svg" alt=""/></a>
+							<div class="container absolute md:top-1/2 left-1/2 -md:bottom-[153px] -translate-x-1/2 md:-translate-y-1/2 z-2">
+								<div class="block-content w-5/12 -lg:w-full ">
+									<h2 class="content lg:title-48 text-[24px] font-extrabold text-white leading-[1.2]">Chất lượng vượt trội, lợi nhuận bền vững, bảo vệ tương lai xanh!</h2><a class="btn primary style-btn-tet mt-10 -md:mt-[20px]" href="">
+										<div class="block-content"><span>khám phá thêm</span><i class="fa-regular fa-arrow-up-right"></i>
+										</div></a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="container block-action-banner absolute md:top-1/2 -md:bottom-[52px] left-1/2 -translate-x-1/2 md:-translate-y-1/2 z-2 -md:flex -md:gap-x-[20px] md:hidden xl:block">
+						<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 swiper-banner-btn-prev md:absolute top-1/2 md:-translate-y-1/2 xl:rem:right-[calc(100%+48px)] "><i class="fa-regular fa-angle-left text-white"></i>
+						</button>
+						<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 swiper-banner-btn-next md:absolute top-1/2 md:-translate-y-1/2 xl:rem:left-[calc(100%+48px)] "><i class="fa-regular fa-angle-right text-white"></i>
+						</button>
+					</div>
+				</div>
+			</section>
+			<section class="section-about section-py overflow-hidden relative after:content-[''] after:block after:absolute after:inset-0 after:backdrop-blur-xl after:z-1 after:xl:hidden">
+				<div class="container"> 
+					<div class="block-about flex flex-col items-start gap-base relative z-2">
+						<h2 class="about-title title-section title-40-full">Về KC Hà Tĩnh</h2>
+						<div class="block-content w-6/12 -lg:w-full">
+							<p class="about-desc text-xl leading-[1.4]">Trải qua chặng đường gần 15 năm gắn bó và đồng hành cùng ngành nông nghiệp tỉnh Hà Tĩnh, Công ty KC Hà Tĩnh đã ghi dấu ấn và trở thành một trong những doanh nghiệp tiêu biểu, tiên phong trong xây dựng chuỗi giá trị nông sản và nền nông nghiệp xanh tại Hà Tĩnh.</p>
+						</div>
+						<ul class="list-stats grid grid-cols-4 -lg:grid-cols-2 w-full gap-base">
+							<li class="stats-item"><span class="stats-title block title-72 text-primary-1 font-bold pb-4 border-b border-utility-100 !leading-[1.15]">15+</span>
+								<div class="stats-content pt-4 text-xl line-clamp-2">Năm hoạt động</div>
+							</li>
+							<li class="stats-item"><span class="stats-title block title-72 text-primary-1 font-bold pb-4 border-b border-utility-100 !leading-[1.15]">40+ </span>
+								<div class="stats-content pt-4 text-xl line-clamp-2">Nước có giao dịch ngoại thương</div>
+							</li>
+							<li class="stats-item"><span class="stats-title block title-72 text-primary-1 font-bold pb-4 border-b border-utility-100 !leading-[1.15]">2000+</span>
+								<div class="stats-content pt-4 text-xl line-clamp-2">Khách hàng</div>
+							</li>
+							<li class="stats-item"><span class="stats-title block title-72 text-primary-1 font-bold pb-4 border-b border-utility-100 !leading-[1.15]">1000+</span>
+								<div class="stats-content pt-4 text-xl line-clamp-2">Sản phẩm</div>
+							</li>
+						</ul><a class="btn primary style-btn-tet hover" href="">
+							<div class="block-content"><span>Giới thiệu</span><i class="fa-regular fa-arrow-up-right"></i>
+							</div></a>
+					</div>
+				</div>
+			</section>
+			<section class="section-featured-products section-py bg-utility-50 relative overflow-hidden">
+				<div class="container">
+					<div class="featured flex flex-col gap-base relative z-2">
+						<div class="featured-top flex-between flex-wrap gap-base">
+							<h2 class="featured-tile title-section title-36 text-primary-1 font-bold">Sản phẩm nổi bật</h2><a class="btn primary style-btn-tet hover" href="">
+								<div class="block-content"><span>Xem tất cả</span><i class="fa-regular fa-arrow-up-right"></i>
+								</div></a>
+						</div>
+						<div class="swiper-column-auto featured-menu relative">
+							<div class="swiper border-b border-utility-200">
+								<ul class="swiper-wrapper featured-menu-list">
+									<li class="item swiper-slide featured-menu-item !w-auto !mr-0 active"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Tất cả</a></li>
+									<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Gạo Ngọc Mầm</a></li>
+									<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Điện mặt trời</a></li>
+									<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Phân bón - Thuốc BVTV</a></li>
+									<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">TAGS - Thuốc thú y</a></li>
+									<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Nông sản, lương thực - Giống cây trồng</a></li>
+									<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Máy nông nghiệp - Nông cụ</a></li>
+								</ul>
+							</div>
+							<div class="bg-btn absolute flex justify-end top-1/2 z-3 -translate-y-1/2 right-0 w-[100px] bg-[linear-gradient(to_right,rgba(246,246,246,0.2),rgba(246,246,246,1)70%)]">
+								<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 btn-next w-7.5 h-7.5 -md:w-[25px] -md:h-[25px] !text-xs bg-primary-1"><i class="fa-regular fa-angle-right text-white"></i>
+								</button>
+							</div>
+						</div>
+						<div class="swiper-column-auto auto-4-column relative">
+							<div class="swiper"> 
+								<div class="swiper-wrapper !flex-nowrap w-auto">
+									<div class="swiper-slide">
+										<div class="product-item h-full w-full relative bg-white border border-transparent transition-500 group hover:border-primary-2 undefined"> 
+											<div class="product-tag absolute left-0 top-0 flex flex-col gap-y-2.75 p-5 z-1 items-start">
+												<div class="update py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-1">Mới</div>
+												<div class="discount py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-2">Giảm 12%</div>
+											</div>
+											<div class="product-thumb"> <a class="img-ratio" href="#!"> <img class="lozad " data-src="./img/product/product-1.svg" alt=""/></a></div>
+											<div class="product-info flex flex-col items-start gap-y-3 p-6 pt-5">
+												<h3 class="product-name text-xl text-utility-950 font-bold line-clamp-2 leading-[1.4] transition- group-hover:text-primary-2"><a href="#!">Đạm Vàng Đầu Trâu </a></h3>
+												<div class="price flex-between flex-wrap gap-y-3 w-full">
+													<div class="price-new text-xl text-primary-2">300.000đ</div>
+													<div class="price-old text-sm text-utility-300 line-through">500.000đ</div>
+												</div><a class="btn primary hover" href="">
+													<div class="block-content"><span>Thêm vào giỏ hàng</span><i class="fa-regular fa-cart-plus"></i>
+													</div></a>
+											</div>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="product-item h-full w-full relative bg-white border border-transparent transition-500 group hover:border-primary-2 undefined"> 
+											<div class="product-tag absolute left-0 top-0 flex flex-col gap-y-2.75 p-5 z-1 items-start">
+												<div class="update py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-1">Mới</div>
+												<div class="discount py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-2">Giảm 12%</div>
+											</div>
+											<div class="product-thumb"> <a class="img-ratio" href="#!"> <img class="lozad " data-src="./img/product/product-1.svg" alt=""/></a></div>
+											<div class="product-info flex flex-col items-start gap-y-3 p-6 pt-5">
+												<h3 class="product-name text-xl text-utility-950 font-bold line-clamp-2 leading-[1.4] transition- group-hover:text-primary-2"><a href="#!">Đạm Vàng Đầu Trâu </a></h3>
+												<div class="price flex-between flex-wrap gap-y-3 w-full">
+													<div class="price-new text-xl text-primary-2">300.000đ</div>
+													<div class="price-old text-sm text-utility-300 line-through">500.000đ</div>
+												</div><a class="btn primary hover" href="">
+													<div class="block-content"><span>Thêm vào giỏ hàng</span><i class="fa-regular fa-cart-plus"></i>
+													</div></a>
+											</div>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="product-item h-full w-full relative bg-white border border-transparent transition-500 group hover:border-primary-2 undefined"> 
+											<div class="product-tag absolute left-0 top-0 flex flex-col gap-y-2.75 p-5 z-1 items-start">
+												<div class="update py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-1">Mới</div>
+												<div class="discount py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-2">Giảm 12%</div>
+											</div>
+											<div class="product-thumb"> <a class="img-ratio" href="#!"> <img class="lozad " data-src="./img/product/product-1.svg" alt=""/></a></div>
+											<div class="product-info flex flex-col items-start gap-y-3 p-6 pt-5">
+												<h3 class="product-name text-xl text-utility-950 font-bold line-clamp-2 leading-[1.4] transition- group-hover:text-primary-2"><a href="#!">Đạm Vàng Đầu Trâu </a></h3>
+												<div class="price flex-between flex-wrap gap-y-3 w-full">
+													<div class="price-new text-xl text-primary-2">300.000đ</div>
+													<div class="price-old text-sm text-utility-300 line-through">500.000đ</div>
+												</div><a class="btn primary hover" href="">
+													<div class="block-content"><span>Thêm vào giỏ hàng</span><i class="fa-regular fa-cart-plus"></i>
+													</div></a>
+											</div>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="product-item h-full w-full relative bg-white border border-transparent transition-500 group hover:border-primary-2 undefined"> 
+											<div class="product-tag absolute left-0 top-0 flex flex-col gap-y-2.75 p-5 z-1 items-start">
+												<div class="update py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-1">Mới</div>
+												<div class="discount py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-2">Giảm 12%</div>
+											</div>
+											<div class="product-thumb"> <a class="img-ratio" href="#!"> <img class="lozad " data-src="./img/product/product-1.svg" alt=""/></a></div>
+											<div class="product-info flex flex-col items-start gap-y-3 p-6 pt-5">
+												<h3 class="product-name text-xl text-utility-950 font-bold line-clamp-2 leading-[1.4] transition- group-hover:text-primary-2"><a href="#!">Đạm Vàng Đầu Trâu </a></h3>
+												<div class="price flex-between flex-wrap gap-y-3 w-full">
+													<div class="price-new text-xl text-primary-2">300.000đ</div>
+													<div class="price-old text-sm text-utility-300 line-through">500.000đ</div>
+												</div><a class="btn primary hover" href="">
+													<div class="block-content"><span>Thêm vào giỏ hàng</span><i class="fa-regular fa-cart-plus"></i>
+													</div></a>
+											</div>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="product-item h-full w-full relative bg-white border border-transparent transition-500 group hover:border-primary-2 undefined"> 
+											<div class="product-tag absolute left-0 top-0 flex flex-col gap-y-2.75 p-5 z-1 items-start">
+												<div class="update py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-1">Mới</div>
+												<div class="discount py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-2">Giảm 12%</div>
+											</div>
+											<div class="product-thumb"> <a class="img-ratio" href="#!"> <img class="lozad " data-src="./img/product/product-1.svg" alt=""/></a></div>
+											<div class="product-info flex flex-col items-start gap-y-3 p-6 pt-5">
+												<h3 class="product-name text-xl text-utility-950 font-bold line-clamp-2 leading-[1.4] transition- group-hover:text-primary-2"><a href="#!">Đạm Vàng Đầu Trâu </a></h3>
+												<div class="price flex-between flex-wrap gap-y-3 w-full">
+													<div class="price-new text-xl text-primary-2">300.000đ</div>
+													<div class="price-old text-sm text-utility-300 line-through">500.000đ</div>
+												</div><a class="btn primary hover" href="">
+													<div class="block-content"><span>Thêm vào giỏ hàng</span><i class="fa-regular fa-cart-plus"></i>
+													</div></a>
+											</div>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="product-item h-full w-full relative bg-white border border-transparent transition-500 group hover:border-primary-2 undefined"> 
+											<div class="product-tag absolute left-0 top-0 flex flex-col gap-y-2.75 p-5 z-1 items-start">
+												<div class="update py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-1">Mới</div>
+												<div class="discount py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-2">Giảm 12%</div>
+											</div>
+											<div class="product-thumb"> <a class="img-ratio" href="#!"> <img class="lozad " data-src="./img/product/product-1.svg" alt=""/></a></div>
+											<div class="product-info flex flex-col items-start gap-y-3 p-6 pt-5">
+												<h3 class="product-name text-xl text-utility-950 font-bold line-clamp-2 leading-[1.4] transition- group-hover:text-primary-2"><a href="#!">Đạm Vàng Đầu Trâu </a></h3>
+												<div class="price flex-between flex-wrap gap-y-3 w-full">
+													<div class="price-new text-xl text-primary-2">300.000đ</div>
+													<div class="price-old text-sm text-utility-300 line-through">500.000đ</div>
+												</div><a class="btn primary hover" href="">
+													<div class="block-content"><span>Thêm vào giỏ hàng</span><i class="fa-regular fa-cart-plus"></i>
+													</div></a>
+											</div>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="product-item h-full w-full relative bg-white border border-transparent transition-500 group hover:border-primary-2 undefined"> 
+											<div class="product-tag absolute left-0 top-0 flex flex-col gap-y-2.75 p-5 z-1 items-start">
+												<div class="update py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-1">Mới</div>
+												<div class="discount py-1.5 px-2 -md:py-1 -md:px-1.5 text-sm -md:text-[12px] text-white bg-primary-2">Giảm 12%</div>
+											</div>
+											<div class="product-thumb"> <a class="img-ratio" href="#!"> <img class="lozad " data-src="./img/product/product-1.svg" alt=""/></a></div>
+											<div class="product-info flex flex-col items-start gap-y-3 p-6 pt-5">
+												<h3 class="product-name text-xl text-utility-950 font-bold line-clamp-2 leading-[1.4] transition- group-hover:text-primary-2"><a href="#!">Đạm Vàng Đầu Trâu </a></h3>
+												<div class="price flex-between flex-wrap gap-y-3 w-full">
+													<div class="price-new text-xl text-primary-2">300.000đ</div>
+													<div class="price-old text-sm text-utility-300 line-through">500.000đ</div>
+												</div><a class="btn primary hover" href="">
+													<div class="block-content"><span>Thêm vào giỏ hàng</span><i class="fa-regular fa-cart-plus"></i>
+													</div></a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="wrap-button-slide in-static">
+								<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 btn-prev"><i class="fa-regular fa-angle-left text-white"></i>
+								</button>
+								<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 btn-next"><i class="fa-regular fa-angle-right text-white"></i>
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="section-service relative overflow-hidden bg-primary-1">
+				<div class="service flex -xl:flex-col">
+					<div class="service-content text-white relative xl:rem:pl-[260px] xl:rem:pr-[72px] -xl:p-[20px_15px] xl:rem:pt-[185px] shrink-0 grow-0 basis-[calc((620/1920)*100%)] z-2">
+						<h2 class="service-content-title title-40 font-bold">Dịch vụ của chúng tôi</h2>
+						<p class="service-content-desc mt-6.5 text-xl leading-[1.4]">Ngày nay, Công ty chúng tôi trở thành nhà phân phối chính thức của nhiều nhà máy và tập đoàn lớn trên Toàn Quốc, trở thành một địa chỉ uy tín đối với bạn hàng, tin cậy của đối tác và là nơi gửi gắm niềm tin của người tiêu dùng.</p>
+					</div>
+					<div class="block-service relative z-2 flex-[0_0_100%] xl:flex-[0_0_calc((1300/1920)*100%)]">
+						<div class="swiper-column-auto">
+							<div class="swiper"> 
+								<div class="swiper-wrapper"> 
+									<div class="swiper-slide !mr-0 !w-[calc(100%/1.61)] md:!w-[calc(100%/2.61)] lg:!w-[calc(100%/3.61)] relative group">
+										<div class="service-thumb img-ratio ratio:pt-[810_360]"><img class="lozad transition-500 group-hover:scale-105" data-src="./img/service/service-1.svg" alt=""/>
+										</div>
+										<div class="services-info absolute bottom-0 left-0 flex flex-col justify-end items-start gap-y-5 w-full h-[40%] py-10 px-8 bg-[linear-gradient(to_bottom,rgba(0,79,43,0),#004F2B)]">
+											<div class="title text-2xl text-white font-bold ">Vận tải</div><a class="btn primary hover !bg-transparent" href="">
+												<div class="block-content"><span>Khám phá thêm</span><i class="fa-regular fa-arrow-up-right"></i>
+												</div></a>
+										</div>
+									</div>
+									<div class="swiper-slide !mr-0 !w-[calc(100%/1.61)] md:!w-[calc(100%/2.61)] lg:!w-[calc(100%/3.61)] relative group">
+										<div class="service-thumb img-ratio ratio:pt-[810_360]"><img class="lozad transition-500 group-hover:scale-105" data-src="./img/service/service-1.svg" alt=""/>
+										</div>
+										<div class="services-info absolute bottom-0 left-0 flex flex-col justify-end items-start gap-y-5 w-full h-[40%] py-10 px-8 bg-[linear-gradient(to_bottom,rgba(0,79,43,0),#004F2B)]">
+											<div class="title text-2xl text-white font-bold ">Vận tải</div><a class="btn primary hover !bg-transparent" href="">
+												<div class="block-content"><span>Khám phá thêm</span><i class="fa-regular fa-arrow-up-right"></i>
+												</div></a>
+										</div>
+									</div>
+									<div class="swiper-slide !mr-0 !w-[calc(100%/1.61)] md:!w-[calc(100%/2.61)] lg:!w-[calc(100%/3.61)] relative group">
+										<div class="service-thumb img-ratio ratio:pt-[810_360]"><img class="lozad transition-500 group-hover:scale-105" data-src="./img/service/service-1.svg" alt=""/>
+										</div>
+										<div class="services-info absolute bottom-0 left-0 flex flex-col justify-end items-start gap-y-5 w-full h-[40%] py-10 px-8 bg-[linear-gradient(to_bottom,rgba(0,79,43,0),#004F2B)]">
+											<div class="title text-2xl text-white font-bold ">Vận tải</div><a class="btn primary hover !bg-transparent" href="">
+												<div class="block-content"><span>Khám phá thêm</span><i class="fa-regular fa-arrow-up-right"></i>
+												</div></a>
+										</div>
+									</div>
+									<div class="swiper-slide !mr-0 !w-[calc(100%/1.61)] md:!w-[calc(100%/2.61)] lg:!w-[calc(100%/3.61)] relative group">
+										<div class="service-thumb img-ratio ratio:pt-[810_360]"><img class="lozad transition-500 group-hover:scale-105" data-src="./img/service/service-1.svg" alt=""/>
+										</div>
+										<div class="services-info absolute bottom-0 left-0 flex flex-col justify-end items-start gap-y-5 w-full h-[40%] py-10 px-8 bg-[linear-gradient(to_bottom,rgba(0,79,43,0),#004F2B)]">
+											<div class="title text-2xl text-white font-bold ">Vận tải</div><a class="btn primary hover !bg-transparent" href="">
+												<div class="block-content"><span>Khám phá thêm</span><i class="fa-regular fa-arrow-up-right"></i>
+												</div></a>
+										</div>
+									</div>
+									<div class="swiper-slide !mr-0 !w-[calc(100%/1.61)] md:!w-[calc(100%/2.61)] lg:!w-[calc(100%/3.61)] relative group">
+										<div class="service-thumb img-ratio ratio:pt-[810_360]"><img class="lozad transition-500 group-hover:scale-105" data-src="./img/service/service-1.svg" alt=""/>
+										</div>
+										<div class="services-info absolute bottom-0 left-0 flex flex-col justify-end items-start gap-y-5 w-full h-[40%] py-10 px-8 bg-[linear-gradient(to_bottom,rgba(0,79,43,0),#004F2B)]">
+											<div class="title text-2xl text-white font-bold ">Vận tải</div><a class="btn primary hover !bg-transparent" href="">
+												<div class="block-content"><span>Khám phá thêm</span><i class="fa-regular fa-arrow-up-right"></i>
+												</div></a>
+										</div>
+									</div>
+									<div class="swiper-slide !mr-0 !w-[calc(100%/1.61)] md:!w-[calc(100%/2.61)] lg:!w-[calc(100%/3.61)] relative group">
+										<div class="service-thumb img-ratio ratio:pt-[810_360]"><img class="lozad transition-500 group-hover:scale-105" data-src="./img/service/service-1.svg" alt=""/>
+										</div>
+										<div class="services-info absolute bottom-0 left-0 flex flex-col justify-end items-start gap-y-5 w-full h-[40%] py-10 px-8 bg-[linear-gradient(to_bottom,rgba(0,79,43,0),#004F2B)]">
+											<div class="title text-2xl text-white font-bold ">Vận tải</div><a class="btn primary hover !bg-transparent" href="">
+												<div class="block-content"><span>Khám phá thêm</span><i class="fa-regular fa-arrow-up-right"></i>
+												</div></a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="section-news section-py relative overflow-hidden bg-utility-50 after:content-[''] after:absolute after:inset-0 after:z-1 after:backdrop-blur-sm after:hidden -lg:after:block">
+				<div class="container">
+					<div class="news flex flex-col gap-base relative z-2">
+						<div class="news-top flex-between flex-wrap gap-base">
+							<h2 class="featured-tile title-section title-40-full">Sản phẩm nổi bật</h2><a class="btn primary style-btn-tet hover" href="">
+								<div class="block-content"><span>Xem tất cả</span><i class="fa-regular fa-arrow-up-right"></i>
+								</div></a>
+						</div>
+						<div class="menu-news"> 
+							<div class="swiper-column-auto featured-menu relative">
+								<div class="swiper border-b border-utility-200">
+									<ul class="swiper-wrapper featured-menu-list">
+										<li class="item swiper-slide featured-menu-item !w-auto !mr-0 active"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Tin mới</a></li>
+										<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Tin hoạt động &amp; Sự kiện</a></li>
+										<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Tin tức thị trường</a></li>
+										<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Tư vấn tiêu dùng</a></li>
+										<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Tuyển dụng</a></li>
+										<li class="item swiper-slide featured-menu-item !w-auto !mr-0 false"><a class="py-1.75 border-b-[2px] border-transparent text-base text-utility-700 font-bold whitespace-nowrap transition-500 select-none hover:border-primary-1 hover:text-primary-1" href="#!">Media &amp; Communication</a></li>
+									</ul>
+								</div>
+								<div class="bg-btn absolute flex justify-end top-1/2 z-3 -translate-y-1/2 right-0 w-[100px] bg-[linear-gradient(to_right,rgba(246,246,246,0.2),rgba(246,246,246,1)70%)]">
+									<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 btn-next w-7.5 h-7.5 -md:w-[25px] -md:h-[25px] !text-xs bg-primary-1"><i class="fa-regular fa-angle-right text-white"></i>
+									</button>
+								</div>
+							</div>
+						</div>
+						<div class="block-news"> 
+							<div class="swiper-column-auto auto-3-column relative">
+								<div class="swiper"> 
+									<div class="swiper-wrapper !flex-nowrap w-auto">
+										<div class="swiper-slide">
+											<div class="news-item">
+												<div class="news-thumb"> <a class="img-ratio ratio:pt-[292_440]" href="#!"><img class="lozad undefined" data-src="./img/news/news-1.svg" alt=""/></a></div>
+												<div class="news-info mt-5">
+													<div class="news-date flex-y-center gap-x-4.75">
+														<svg class="stroke-utility-500 w-3.75 h-3.w-3.75" width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M5 1V2H9V1C9 0.46875 9.4375 0 10 0C10.5312 0 11 0.46875 11 1V2H12.5C13.3125 2 14 2.6875 14 3.5V5H0V3.5C0 2.6875 0.65625 2 1.5 2H3V1C3 0.46875 3.4375 0 4 0C4.53125 0 5 0.46875 5 1ZM0 6H14V14.5C14 15.3438 13.3125 16 12.5 16H1.5C0.65625 16 0 15.3438 0 14.5V6ZM2.5 8C2.21875 8 2 8.25 2 8.5V11.5C2 11.7812 2.21875 12 2.5 12H5.5C5.75 12 6 11.7812 6 11.5V8.5C6 8.25 5.75 8 5.5 8H2.5Z" fill="#818181"></path>
+														</svg><span class="date-content text-2xl -md:text-[16px] font-bold text-utility-500">08.08.2024</span>
+													</div>
+													<h3 class="news-name text-2xl -md:text-[18px] font-bold leading-[1.24] line-clamp-2 mt-2"> <a href="#!">Nông sản là gì? Kinh doanh nông sản cần tuân thủ các điều kiện gì? </a></h3>
+												</div>
+											</div>
+										</div>
+										<div class="swiper-slide">
+											<div class="news-item">
+												<div class="news-thumb"> <a class="img-ratio ratio:pt-[292_440]" href="#!"><img class="lozad undefined" data-src="./img/news/news-1.svg" alt=""/></a></div>
+												<div class="news-info mt-5">
+													<div class="news-date flex-y-center gap-x-4.75">
+														<svg class="stroke-utility-500 w-3.75 h-3.w-3.75" width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M5 1V2H9V1C9 0.46875 9.4375 0 10 0C10.5312 0 11 0.46875 11 1V2H12.5C13.3125 2 14 2.6875 14 3.5V5H0V3.5C0 2.6875 0.65625 2 1.5 2H3V1C3 0.46875 3.4375 0 4 0C4.53125 0 5 0.46875 5 1ZM0 6H14V14.5C14 15.3438 13.3125 16 12.5 16H1.5C0.65625 16 0 15.3438 0 14.5V6ZM2.5 8C2.21875 8 2 8.25 2 8.5V11.5C2 11.7812 2.21875 12 2.5 12H5.5C5.75 12 6 11.7812 6 11.5V8.5C6 8.25 5.75 8 5.5 8H2.5Z" fill="#818181"></path>
+														</svg><span class="date-content text-2xl -md:text-[16px] font-bold text-utility-500">08.08.2024</span>
+													</div>
+													<h3 class="news-name text-2xl -md:text-[18px] font-bold leading-[1.24] line-clamp-2 mt-2"> <a href="#!">Nông sản là gì? Kinh doanh nông sản cần tuân thủ các điều kiện gì? </a></h3>
+												</div>
+											</div>
+										</div>
+										<div class="swiper-slide">
+											<div class="news-item">
+												<div class="news-thumb"> <a class="img-ratio ratio:pt-[292_440]" href="#!"><img class="lozad undefined" data-src="./img/news/news-1.svg" alt=""/></a></div>
+												<div class="news-info mt-5">
+													<div class="news-date flex-y-center gap-x-4.75">
+														<svg class="stroke-utility-500 w-3.75 h-3.w-3.75" width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M5 1V2H9V1C9 0.46875 9.4375 0 10 0C10.5312 0 11 0.46875 11 1V2H12.5C13.3125 2 14 2.6875 14 3.5V5H0V3.5C0 2.6875 0.65625 2 1.5 2H3V1C3 0.46875 3.4375 0 4 0C4.53125 0 5 0.46875 5 1ZM0 6H14V14.5C14 15.3438 13.3125 16 12.5 16H1.5C0.65625 16 0 15.3438 0 14.5V6ZM2.5 8C2.21875 8 2 8.25 2 8.5V11.5C2 11.7812 2.21875 12 2.5 12H5.5C5.75 12 6 11.7812 6 11.5V8.5C6 8.25 5.75 8 5.5 8H2.5Z" fill="#818181"></path>
+														</svg><span class="date-content text-2xl -md:text-[16px] font-bold text-utility-500">08.08.2024</span>
+													</div>
+													<h3 class="news-name text-2xl -md:text-[18px] font-bold leading-[1.24] line-clamp-2 mt-2"> <a href="#!">Nông sản là gì? Kinh doanh nông sản cần tuân thủ các điều kiện gì? </a></h3>
+												</div>
+											</div>
+										</div>
+										<div class="swiper-slide">
+											<div class="news-item">
+												<div class="news-thumb"> <a class="img-ratio ratio:pt-[292_440]" href="#!"><img class="lozad undefined" data-src="./img/news/news-1.svg" alt=""/></a></div>
+												<div class="news-info mt-5">
+													<div class="news-date flex-y-center gap-x-4.75">
+														<svg class="stroke-utility-500 w-3.75 h-3.w-3.75" width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M5 1V2H9V1C9 0.46875 9.4375 0 10 0C10.5312 0 11 0.46875 11 1V2H12.5C13.3125 2 14 2.6875 14 3.5V5H0V3.5C0 2.6875 0.65625 2 1.5 2H3V1C3 0.46875 3.4375 0 4 0C4.53125 0 5 0.46875 5 1ZM0 6H14V14.5C14 15.3438 13.3125 16 12.5 16H1.5C0.65625 16 0 15.3438 0 14.5V6ZM2.5 8C2.21875 8 2 8.25 2 8.5V11.5C2 11.7812 2.21875 12 2.5 12H5.5C5.75 12 6 11.7812 6 11.5V8.5C6 8.25 5.75 8 5.5 8H2.5Z" fill="#818181"></path>
+														</svg><span class="date-content text-2xl -md:text-[16px] font-bold text-utility-500">08.08.2024</span>
+													</div>
+													<h3 class="news-name text-2xl -md:text-[18px] font-bold leading-[1.24] line-clamp-2 mt-2"> <a href="#!">Nông sản là gì? Kinh doanh nông sản cần tuân thủ các điều kiện gì? </a></h3>
+												</div>
+											</div>
+										</div>
+										<div class="swiper-slide">
+											<div class="news-item">
+												<div class="news-thumb"> <a class="img-ratio ratio:pt-[292_440]" href="#!"><img class="lozad undefined" data-src="./img/news/news-1.svg" alt=""/></a></div>
+												<div class="news-info mt-5">
+													<div class="news-date flex-y-center gap-x-4.75">
+														<svg class="stroke-utility-500 w-3.75 h-3.w-3.75" width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M5 1V2H9V1C9 0.46875 9.4375 0 10 0C10.5312 0 11 0.46875 11 1V2H12.5C13.3125 2 14 2.6875 14 3.5V5H0V3.5C0 2.6875 0.65625 2 1.5 2H3V1C3 0.46875 3.4375 0 4 0C4.53125 0 5 0.46875 5 1ZM0 6H14V14.5C14 15.3438 13.3125 16 12.5 16H1.5C0.65625 16 0 15.3438 0 14.5V6ZM2.5 8C2.21875 8 2 8.25 2 8.5V11.5C2 11.7812 2.21875 12 2.5 12H5.5C5.75 12 6 11.7812 6 11.5V8.5C6 8.25 5.75 8 5.5 8H2.5Z" fill="#818181"></path>
+														</svg><span class="date-content text-2xl -md:text-[16px] font-bold text-utility-500">08.08.2024</span>
+													</div>
+													<h3 class="news-name text-2xl -md:text-[18px] font-bold leading-[1.24] line-clamp-2 mt-2"> <a href="#!">Nông sản là gì? Kinh doanh nông sản cần tuân thủ các điều kiện gì? </a></h3>
+												</div>
+											</div>
+										</div>
+										<div class="swiper-slide">
+											<div class="news-item">
+												<div class="news-thumb"> <a class="img-ratio ratio:pt-[292_440]" href="#!"><img class="lozad undefined" data-src="./img/news/news-1.svg" alt=""/></a></div>
+												<div class="news-info mt-5">
+													<div class="news-date flex-y-center gap-x-4.75">
+														<svg class="stroke-utility-500 w-3.75 h-3.w-3.75" width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M5 1V2H9V1C9 0.46875 9.4375 0 10 0C10.5312 0 11 0.46875 11 1V2H12.5C13.3125 2 14 2.6875 14 3.5V5H0V3.5C0 2.6875 0.65625 2 1.5 2H3V1C3 0.46875 3.4375 0 4 0C4.53125 0 5 0.46875 5 1ZM0 6H14V14.5C14 15.3438 13.3125 16 12.5 16H1.5C0.65625 16 0 15.3438 0 14.5V6ZM2.5 8C2.21875 8 2 8.25 2 8.5V11.5C2 11.7812 2.21875 12 2.5 12H5.5C5.75 12 6 11.7812 6 11.5V8.5C6 8.25 5.75 8 5.5 8H2.5Z" fill="#818181"></path>
+														</svg><span class="date-content text-2xl -md:text-[16px] font-bold text-utility-500">08.08.2024</span>
+													</div>
+													<h3 class="news-name text-2xl -md:text-[18px] font-bold leading-[1.24] line-clamp-2 mt-2"> <a href="#!">Nông sản là gì? Kinh doanh nông sản cần tuân thủ các điều kiện gì? </a></h3>
+												</div>
+											</div>
+										</div>
+										<div class="swiper-slide">
+											<div class="news-item">
+												<div class="news-thumb"> <a class="img-ratio ratio:pt-[292_440]" href="#!"><img class="lozad undefined" data-src="./img/news/news-1.svg" alt=""/></a></div>
+												<div class="news-info mt-5">
+													<div class="news-date flex-y-center gap-x-4.75">
+														<svg class="stroke-utility-500 w-3.75 h-3.w-3.75" width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M5 1V2H9V1C9 0.46875 9.4375 0 10 0C10.5312 0 11 0.46875 11 1V2H12.5C13.3125 2 14 2.6875 14 3.5V5H0V3.5C0 2.6875 0.65625 2 1.5 2H3V1C3 0.46875 3.4375 0 4 0C4.53125 0 5 0.46875 5 1ZM0 6H14V14.5C14 15.3438 13.3125 16 12.5 16H1.5C0.65625 16 0 15.3438 0 14.5V6ZM2.5 8C2.21875 8 2 8.25 2 8.5V11.5C2 11.7812 2.21875 12 2.5 12H5.5C5.75 12 6 11.7812 6 11.5V8.5C6 8.25 5.75 8 5.5 8H2.5Z" fill="#818181"></path>
+														</svg><span class="date-content text-2xl -md:text-[16px] font-bold text-utility-500">08.08.2024</span>
+													</div>
+													<h3 class="news-name text-2xl -md:text-[18px] font-bold leading-[1.24] line-clamp-2 mt-2"> <a href="#!">Nông sản là gì? Kinh doanh nông sản cần tuân thủ các điều kiện gì? </a></h3>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="wrap-button-slide in-static">
+									<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 btn-prev"><i class="fa-regular fa-angle-left text-white"></i>
+									</button>
+									<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 btn-next"><i class="fa-regular fa-angle-right text-white"></i>
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="section-presence pt-30 pb-7.5 relative overflow-hidden">
+				<div class="presence flex relative z-2 -xl:flex-col -xl:px-[15px]">
+					<div class="presence-nation xl:rem:pl-[260px] xl:pr-2.5 xl:flex-[0_0_calc((690/1920)*100%)] -xl:w-full">
+						<h2 class="presence-nation-title title-section title-40-full pb-3 border-b border-primary-1">Sự hiện diện toàn cầu</h2>
+						<ul class="presence-nation-list grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-2 gap-x-5 gap-y-4 pt-4">
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+							<li class="item flex-y-center gap-x-3 py-1.75">
+								<div class="presence-nation-img w-10">
+									<div class="img-ratio"><img class="lozad undefined" data-src="./img/presence-nation/presence-nation-1.svg" alt=""/>
+									</div>
+								</div><span class="content text-lg capitalize">Lào</span>
+							</li>
+						</ul>
+					</div>
+					<div class="presence-block-map xl:flex-[0_0_calc((1230/1920)*100%)] -xl:w-full xl:rem:pr-[92px]">
+						<div class="presence-map img-full"> <img class="lozad undefined" data-src="./img/map.svg" alt=""/>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="section-partner section-py bg-utility-50 relative overflow-hidden">
+				<div class="container"> 
+					<div class="partner-list relative z-2">
+						<div class="swiper-column-auto auto-6-column relative">
+							<div class="swiper"> 
+								<div class="swiper-wrapper">
+									<div class="swiper-slide group">
+										<div class="partner-thumb img-ratio ratio:pt-[120_200] border border-transparent transition-500 group-hover:hover:border-primary-1"><img class="lozad undefined" data-src="./img/partner-1.svg" alt=""/>
+										</div>
+										<div class="partner-info pt-4 text-center text-lg leading-[1.4] text-utility-950 transition-500 group-hover:text-primary-1 line-clamp-2">Bộ Nông nghiệp và Phát triển nông thôn</div>
+									</div>
+									<div class="swiper-slide group">
+										<div class="partner-thumb img-ratio ratio:pt-[120_200] border border-transparent transition-500 group-hover:hover:border-primary-1"><img class="lozad undefined" data-src="./img/partner-1.svg" alt=""/>
+										</div>
+										<div class="partner-info pt-4 text-center text-lg leading-[1.4] text-utility-950 transition-500 group-hover:text-primary-1 line-clamp-2">Bộ Nông nghiệp và Phát triển nông thôn</div>
+									</div>
+									<div class="swiper-slide group">
+										<div class="partner-thumb img-ratio ratio:pt-[120_200] border border-transparent transition-500 group-hover:hover:border-primary-1"><img class="lozad undefined" data-src="./img/partner-1.svg" alt=""/>
+										</div>
+										<div class="partner-info pt-4 text-center text-lg leading-[1.4] text-utility-950 transition-500 group-hover:text-primary-1 line-clamp-2">Bộ Nông nghiệp và Phát triển nông thôn</div>
+									</div>
+									<div class="swiper-slide group">
+										<div class="partner-thumb img-ratio ratio:pt-[120_200] border border-transparent transition-500 group-hover:hover:border-primary-1"><img class="lozad undefined" data-src="./img/partner-1.svg" alt=""/>
+										</div>
+										<div class="partner-info pt-4 text-center text-lg leading-[1.4] text-utility-950 transition-500 group-hover:text-primary-1 line-clamp-2">Bộ Nông nghiệp và Phát triển nông thôn</div>
+									</div>
+									<div class="swiper-slide group">
+										<div class="partner-thumb img-ratio ratio:pt-[120_200] border border-transparent transition-500 group-hover:hover:border-primary-1"><img class="lozad undefined" data-src="./img/partner-1.svg" alt=""/>
+										</div>
+										<div class="partner-info pt-4 text-center text-lg leading-[1.4] text-utility-950 transition-500 group-hover:text-primary-1 line-clamp-2">Bộ Nông nghiệp và Phát triển nông thôn</div>
+									</div>
+									<div class="swiper-slide group">
+										<div class="partner-thumb img-ratio ratio:pt-[120_200] border border-transparent transition-500 group-hover:hover:border-primary-1"><img class="lozad undefined" data-src="./img/partner-1.svg" alt=""/>
+										</div>
+										<div class="partner-info pt-4 text-center text-lg leading-[1.4] text-utility-950 transition-500 group-hover:text-primary-1 line-clamp-2">Bộ Nông nghiệp và Phát triển nông thôn</div>
+									</div>
+									<div class="swiper-slide group">
+										<div class="partner-thumb img-ratio ratio:pt-[120_200] border border-transparent transition-500 group-hover:hover:border-primary-1"><img class="lozad undefined" data-src="./img/partner-1.svg" alt=""/>
+										</div>
+										<div class="partner-info pt-4 text-center text-lg leading-[1.4] text-utility-950 transition-500 group-hover:text-primary-1 line-clamp-2">Bộ Nông nghiệp và Phát triển nông thôn</div>
+									</div>
+									<div class="swiper-slide group">
+										<div class="partner-thumb img-ratio ratio:pt-[120_200] border border-transparent transition-500 group-hover:hover:border-primary-1"><img class="lozad undefined" data-src="./img/partner-1.svg" alt=""/>
+										</div>
+										<div class="partner-info pt-4 text-center text-lg leading-[1.4] text-utility-950 transition-500 group-hover:text-primary-1 line-clamp-2">Bộ Nông nghiệp và Phát triển nông thôn</div>
+									</div>
+								</div>
+							</div>
+							<div class="wrap-button-slide in-static">
+								<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 btn-prev !translate-y-0 !top-13"><i class="fa-regular fa-angle-left text-white"></i>
+								</button>
+								<button class="btn w-10 h-10 rounded-full bg-[rgba(0,0,0,0.36)] text-2xl transition-all duration-[0.4s] hover:bg-primary-2 btn-next !translate-y-0 !top-13"><i class="fa-regular fa-angle-right text-white"></i>
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer class="section-py !pb-10 bg-cover relative bg-primary-1">
+			<div class="container relative z-2">
+				<div class="footer-main flex -md:flex-col -md:gap-base">
+					<div class="footer-logo md:w-[calc((258/1400)*100%)] md:pr-[calc((50/1400)*100%)]"><a class="md:img-ratio md:ratio:pt-[141_210] -md:max-w-full" href="#!"><img class="lozad logo-footer-default" data-src="./img/bg-icon/logo-footer.svg" alt=""/></a></div>
+					<div class="footer-contact-info md:w-[calc((700/1400)*100%)] md:rem:pr-[24px] lg:pr-[calc((196/1400)*100%)] "> 
+						<h3 class="footer-title text-xl text-white font-bold uppercase">THÔNG TIN LIÊN HỆ</h3>
+						<ul class="footer-contact-list flex flex-col gap-y-2 mt-5 text-white"> 
+							<li class="item"> 
+								<div class="block-contact-content text-lg leading-[1.4]"><span class="contact-title font-bold">Địa chỉ:</span><span class="contact-content">Km 09 đường tránh Thành phố, Phường Hà Huy Tập, tỉnh Hà Tĩnh, Việt Nam</span></div>
+							</li>
+							<li class="item"> 
+								<div class="block-contact-content text-lg leading-[1.4]"><span class="contact-title font-bold">Email: </span><a class="contact-content" href="#!">contact@kchatinh.vn</a></div>
+							</li>
+							<li class="item"> 
+								<div class="block-contact-content text-lg leading-[1.4]"><span class="contact-title font-bold">Hotline: </span><a class="contact-content" href="#!">19008026</a></div>
+							</li>
+						</ul>
+						<ul class="list-social flex-y-center gap-x-5 mt-8.5 -md:mt-5">
+							<li class="item"><a class="w-14 h-14 rounded-full flex-center border border-primary-2 text-primary-2 transition-500 hover:bg-primary-2 hover:text-white" href="#!"><i class="fa-brands fa-linkedin text-xl text-inherit"></i></a></li>
+							<li class="item"><a class="w-14 h-14 rounded-full flex-center border border-primary-2 text-primary-2 transition-500 hover:bg-primary-2 hover:text-white" href="#!"><i class="fa-brands fa-facebook text-xl text-inherit"></i></a></li>
+							<li class="item"><a class="w-14 h-14 rounded-full flex-center border border-primary-2 text-primary-2 transition-500 hover:bg-primary-2 hover:text-white" href="#!"><i class="fa-brands fa-youtube text-xl text-inherit"></i></a></li>
+							<li class="item"><a class="w-14 h-14 rounded-full flex-center border border-primary-2 text-primary-2 transition-500 hover:bg-primary-2 hover:text-white" href="#!"><i class="fa-brands fa-instagram text-xl text-inherit"></i></a></li>
+						</ul>
+					</div>
+					<div class="footer-map md:w-[calc((440/1400)*100%)]"> 
+						<h3 class="footer-title text-xl text-white font-bold uppercase">HƯỚNG DẪN ĐƯỜNG ĐI</h3>
+						<div class="footer-map mt-4.5"><a class="img-ratio ratio:pt-[209_440]" href="#!"><img class="lozad undefined" data-src="./img/footer-map.svg" alt=""/></a></div>
+					</div>
+				</div>
+			</div>
+			<div class="footer-bottom -lg:pb-[56px] -md:backdrop-blur-sm relative z-10">
+				<div class="container">
+					<div class="footer-bottom-child flex-between -lg:justify-center flex-wrap gap-base pt-5 mt-15 border-t border-[rgba(255,255,255,0.8)]"> <span class="copyright text-sm text-white ">© 2024 KC Hà Tĩnh . All Rights Reserved. Thiết kế web bởi Cánh Cam.</span>
+						<div class="footer-clause flex-y-center flex-wrap justify-center gap-x-7.5 gap-y-3">
+							<ul class="list-clause text-white flex-y-center gap-x-5">
+								<li class="item text-sm"><a href="#!">Sitemap</a></li>
+								<li class="item text-sm"><a href="#!">Chính sách bảo mật</a></li>
+								<li class="item text-sm"><a href="#!">Điều khoản điều kiện</a></li>
+							</ul>
+							<div class="bocongthuong-logo"> <img class="lozad max-w-full" data-src="./img/bocongthuong-logo.svg" alt=""/>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<div class="menu-mobile fixed bottom-0 left-0 w-full bg-white z-[1002] shadow-[0_2px_10px_10px_rgba(0,0,0,0.05)] lg:hidden">
+			<ul class="list-menu-mobile-action grid grid-cols-5 text-utility-600">
+				<li class="item active"><a class="flex flex-col gap-y-[2px] items-center w-full p-[10px_5px]" href="#!"><i class="fa-regular fa-house text-[16px]"></i><span class="content text-[12px]">Trang chủ</span></a></li>
+				<li class="item"><a class="flex flex-col gap-y-[2px] items-center w-full p-[10px_5px]" href="#!"><i class="fa-regular fa-cart-shopping text-[16px]"></i><span class="content text-[12px]">Giỏ hàng</span></a></li>
+				<li class="item open-search-mobile flex flex-col gap-y-[2px] items-center w-full p-[10px_5px]"><i class="fa-regular fa-magnifying-glass text-[16px]"></i><span class="content text-[12px]">Trang chủ</span></li>
+				<li class="item open-hamburger-menu flex flex-col gap-y-[2px] items-center w-full p-[10px_5px]"><i class="fa-regular fa-list text-[16px]"></i><span class="content text-[12px]">Danh mục</span></li>
+				<li class="item"> <a class="flex flex-col gap-y-[2px] items-center w-full p-[10px_5px]" href="#!"><i class="fa-regular fa-circle-user text-[16px]"></i><span class="content text-[12px]">Người dùng</span></a></li>
+			</ul>
+		</div>
+		<div class="hamburger-menu fixed inset-0 z-[1003] bg-white opacity-0 invisible translate-y-[25%] transition-500"> 
+			<div class="hamburger-menu-top flex-between pl-[15px] border-b-[2px] border-primary-2 bg-primary-1">
+				<div class="title text-[15px] font-bold uppercase text-white">Danh mục</div>
+				<button class="close-hamburger-menu w-[40px] h-[40px] bg-[#125937]"><i class="fa-regular fa-xmark text-[18px] text-white"></i></button>
+			</div>
+			<ul class="hamburger-list-menu text-utility-900">
+				<li class="item active"><a class="block p-[12.5px_15px] text-sm" href="#!">Trang chủ </a></li>
+				<li class="item"> <a class="block p-[12.5px_15px] text-sm" href="#!">Trang chủ </a></li>
+				<li class="item"> <a class="block p-[12.5px_15px] text-sm" href="#!">Trang chủ </a></li>
+				<li class="item"> <a class="block p-[12.5px_15px] text-sm" href="#!">Trang chủ </a></li>
+				<li class="item"> <a class="block p-[12.5px_15px] text-sm" href="#!">Trang chủ </a></li>
+			</ul>
+		</div>
+		<div class="header-search-form">
+			<div class="close flex items-center justify-center absolute top-0 right-0 bg-white text-3xl cursor-pointer w-12.5 h-12.5"><i class="fa-light fa-xmark"></i></div>
+			<div class="container">
+				<div class="wrap-form-search-product">
+					<div class="productsearchbox">
+						<input type="text" placeholder="Tìm kiếm"/>
+						<button></button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<ul class="list-tool fixed right-10 -lg:right-[12px] bottom-10 -lg:bottom-[calc(56px+12px)] flex flex-col gap-y-1 z-[998]">
+			<li class="item button-to-top flex-center w-11 h-11 -md:w-[32px] -md:h-[32px] rounded-lg bg-primary-2 text-xl -md:text-[14px] text-white cursor-pointer"><i class="fa-regular fa-up-to-line "></i></li>
+			<li class="item text-xl -md:text-[14px] text-white"><a class="w-11 h-11 -md:w-[32px] -md:h-[32px] rounded-lg bg-utility-300 flex-center" href="#!"> <i class="fa-regular fa-phone"></i></a></li>
+			<li class="item text-xl -md:text-[14px] text-white"><a class="w-11 h-11 -md:w-[32px] -md:h-[32px] rounded-lg bg-utility-300 flex-center" href="#!"> <i class="fa-regular fa-pen-to-square"></i></a></li>
+			<li class="item text-xl -md:text-[14px] text-white"><a class="w-11 h-11 -md:w-[32px] -md:h-[32px] rounded-lg bg-utility-300 flex-center" href="#!"> <img class="lozad w-6.5 h-6.5 -md:w-[18px]" data-src="./img/zalo.svg" alt=""/></a></li>
+			<li class="item text-xl -md:text-[14px] text-white"><a class="w-11 h-11 -md:w-[32px] -md:h-[32px] rounded-lg bg-utility-300 flex-center" href="#!"> <img class="lozad w-6.5 h-6.5 -md:w-[18px]" data-src="./img/mess.svg" alt=""/></a></li>
+		</ul>
+		<script src="./js/core.min.js"></script>
+		<script src="./js/main.min.js"></script>
+	</body>
+</html>
