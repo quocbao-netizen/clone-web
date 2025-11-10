@@ -1,0 +1,27 @@
+.section-listPrd 
+    .listPrd
+        .listPrd-main
+            .listPrd-filter-main
+                .listPrd-filter-item
+                    .title
+                        &.active
+                            .name a
+                                @apply text-primary-1 font-bold
+                            &::after
+                                @apply text-primary-1 content-['\f068']
+                        .name a
+                            @apply text-2xl text-utility-950 leading-[1.35] transition-300
+                        &::after
+                            @apply content-['\2b'] font-awesome text-xl text-utility-500
+                    &::after, &:first-child::before
+                        @apply content-[''] block w-full border-b border-utility-100 my-4
+                    &:last-child::after
+                        @apply mb-0
+                    &:first-child::before
+                        @apply mt-0
+                .btn-listPrd-filter
+                    &.active
+                        &>:first-child
+                            @apply hidden
+                        &>:last-child
+                            @apply inline-block
